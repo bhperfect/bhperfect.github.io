@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -203,6 +207,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -224,7 +255,7 @@
             </div>
 
             <div class="stat-value">
-                11.6
+                8.5
                 mi
             </div>
 
@@ -238,7 +269,7 @@
             </div>
 
             <div class="stat-value">
-                2457
+                2429
                 ft
             </div>
 
@@ -304,7 +335,40 @@
 
     <article>
 
-        <p>My family was camping at Clark Fork, and I wanted to bag a peak before enjoying the family camping weekend. Jasmine and I went up the day before</p>
+        <p>My family was camping at Clark Fork, and I wanted to bag a peak before enjoying the family camping weekend. Jasmine and I went up the day before to climb Stanislaus Peak. Stanislaus Peak is a nice-looking (from afar) pile of volcanic choss located on the Sierra crest. It is accessed from near Sonora Pass on CA-108; a few parking options are possible, but we used a small one directly served by the Stanislaus Peak Trail.</p>
+<p>The trail was well-marked and traverses open country with beautiful scenery. Stanislaus Peak loomed in the distance, looking imposing all the while. The trail traversed on the western side of the ridge joining Stanislaus to Sonora Peak, with mellow rollers. Near the slopes up the summit block, the trail brought us up to the ridge line, where the largely flat terrain suddenly gave way to precipitous drops down towards the eastern side of the Sierras.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Our target: Stanislaus Peak.
+    </figcaption>
+</figure>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: The East side of the ridge approach drops precipitously
+    </figcaption>
+</figure>
+<p>The scramble up to the summit gets increasingly steeper and looser as you go; Jasmine opted to descend while I raced up to tag the summit and meet her on the way down. There were a few places where I wished I had brought a helmet.</p>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: Racing the rain back to the car, with Stanislaus Peak in the background
+    </figcaption>
+</figure>
+<p>Back on the main trail, we started to work our way back, as dark clouds gathered and moved towards us. I had hoped to take a side trip to also tag Sonora Peak, but that was not going to be in the cards for us. We picked up the pace and jogged down as the rain began, getting only mildly soggy before reaching the car. This is a very fun area, although this particular trail is just an out and back.</p>
 
     </article>
 
@@ -526,6 +590,18 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 

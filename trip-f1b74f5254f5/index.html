@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -203,6 +207,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -304,7 +335,59 @@
 
     <article>
 
-        
+        <p>The Regular Route on Fairview Dome was a great way to end my 2020 climbing season. Tuolumne was damn cold, but there was no snow yet and there were rocks to climb. Jacob and I drove up on Friday night, camped on an old logging road outside the park, and then finished the drive Saturday morning. We arrived at the base as the sun was coming up, and it was still frosty out.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Looking down from the top of the second pitch.
+    </figcaption>
+</figure>
+<p>The route starts off with a 5.9 pitch and then gets progressively easier. Jacob took the first pitch and we swung leads. The first pitch took a while, between the technical challenges and needing to pause to regain hand warmth. Everything after that was pure Type 1 fun. The climbing was interesting and engaging, and there was no additional crux hanging over us. After the first 6 pitches, the route breaks climber&#x27;s right on a thin ledge system, and then the difficulty backs way off. We cruised up the last 4-ish pitches in a simul block just as the sky started to produce sunset colors.</p>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: The pitch 7 traverse
+    </figcaption>
+</figure>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: Blazing sunset colors form the summit
+    </figcaption>
+</figure>
+<p>We spent a few minutes on the summit, soaking in the last bit of warmth from the sun and taking pictures. The descent went quickly, and we were grateful to have just enough daylight left to get off the slabs. We made it back to the cars with no headlamps and cooked a tasty dinner. The next day, we went down to the valley to head up the Grack (5.6) wearing Halloween onesies.</p>
+<figure id="photo-4">
+    <img
+        src="photos/004.jpg"
+        alt="Photo 4"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 4: Approximate route overlay, from the base.
+    </figcaption>
+</figure>
+<figure id="photo-5">
+    <img
+        src="photos/005.jpg"
+        alt="Photo 5"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 5: Halloween onesies.
+    </figcaption>
+</figure>
 
     </article>
 
@@ -526,6 +609,26 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 

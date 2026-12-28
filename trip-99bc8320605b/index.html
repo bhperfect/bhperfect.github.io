@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -203,6 +207,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -304,7 +335,41 @@
 
     <article>
 
-        
+        <p>Crystal Crag is a cool mountain situated near Mammoth Lakes. It is prominently visible from much of the surrounding area and its sharp summit catches the eye. Perhaps most interesting is that a large vein of white quartz is exposed high up on the mountain.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Crystal Crag. The eponymous vein of quartz can be seen on the left flank.
+    </figcaption>
+</figure>
+<p>I teamed up with my buddy Jacob and a smattering of acquaintances (and acquaintances of acquanitances) to climb the North Arete, 5.6, (which is the route known for the pitch through the crystal vein.) This was my first climbing trip with Jacob who, while he had been a close friend for many years, had developed his interest in climbing independently of me while I was living in Washington. I was interested to see what he had!</p>
+<p>The morning was very brisk, but we still encountered traffic at the start of the route. We attempted the 5.8 direct start option, but found the pitch to be very dirty and the rock simply too cold to climb. And so, we waited. We eventually got on the route and started up. The going was slow, both due to traffic and our own slowness. The route goes at 5.6, but has a few oddities and weird moves that can certainly feel harder if you are not finding the best way to overcome them.</p>
+<p>The crystal pitch was very cool, and I would definitely recommend this climb, if just for that. Once we gained the ridge, there was a lengthy traverse to the summit proper, which was some very high quality scrambling. The climbing was engaging and a bit challenging, while never reaching the sort of exposure that demanded a rope.</p>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: The Crystal pitch was a real treat.
+    </figcaption>
+</figure>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: Some great scrambling moves on the traverse to the summit.
+    </figcaption>
+</figure>
+<p>The descent was a self evident 3rd-4th class scramble. Regrettably, I had turned off my GPS unit to conserve battery and because it tended to get confused on steep faces, so my route does not include the climbing route or the descent. This was a fairly beginniner friendly route with some great Type 1 fun highlights!</p>
 
     </article>
 
@@ -526,6 +591,18 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 

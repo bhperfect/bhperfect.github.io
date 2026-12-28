@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -205,6 +209,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -306,7 +337,50 @@
 
     <article>
 
-        
+        <p>Trevor, Mike, Brian, and I joined forces for a stunning 3-day ascent of Glacier Peak for me to complete my Washington volcanoes bingo card. Glacier was one of those peaks that I had intended to do for a long time, but some combination of time commitment, conditions, or a more immediately compelling objective had kept me from it. Now that I knew I was spending my last summer in Washington for a while, it was time to get it done.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Absolutely stunning trail traverses above the treeline, with excellent mountian views to boot
+    </figcaption>
+</figure>
+<p>This mountain is an ass kicking, but the scenery is incredible and the trail was very good. We started from the North Fork Sauk Trailhead and busted out a long day of trail miles. The company was good, the trail was generally well-defined, and there was plenty of elevation gain. We made it to Glacier Gap for our first camp-- a long day that positioned us very well for the next day.</p>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: A cheeky marmot insistent on chewing my backpack straps when we stopped for a snack. I forgave him, because he posed for this picture for me.
+    </figcaption>
+</figure>
+<p>We awoke to heavy rain, and hung out in our tents until the storm subsided. We got a late start due to the rain and headed out in day packs. We followed the Disappointment Peak/Gerdine Ridge route on a faint but usable climber&#x27;s trail until we reached the Cool Glacier. An alternate route ascends 4th class up to Disappointment Peak directly to bypass the glacier, but the group consensus was to travel the glacier. I expected the Cool to be a fairly mellow glacier, but instead we found several challenging cathedral ceiling crevasses, with old bootpack leading right over snow bridges that seemed like they would collapse in a stiff breeze. Properly put back in our place, we gingerly navigated the glacier to reach the upper slopes of the peak. Disappointment Peak was indeed a proper false summit. Heavy clouds had obstructed the summit, and we kept expecting to to out. We discussed whether we even wanted to summit if there were not going to be any views, but then the clouds lifted and we could see the summit within striking distance.</p>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: On our way down, after battling intermittent clouds.
+    </figcaption>
+</figure>
+<p>We quickly made our way to the top and got a few seconds of views before the clouds settled in again. After 15 minutes on the top with intermittent visibility, we began the descent. We were blessed with decent weather for the rest of the trip. The remaining miles out went quickly as we enjoyed plentiful snacks and conversations.</p>
+<figure id="photo-4">
+    <img
+        src="photos/004.jpg"
+        alt="Photo 4"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 4: Heading down the Cool Glacier.
+    </figcaption>
+</figure>
 
     </article>
 
@@ -528,6 +602,22 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 

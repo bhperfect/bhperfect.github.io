@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -205,6 +209,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge unavailable"
+          title="GPS not available"
+          aria-label="GPS: no">
+        <span aria-hidden="true">–</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge available"
+          title="Marked ready to publish"
+          aria-label="Finalized: yes">
+        <span aria-hidden="true">✓</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -325,9 +356,7 @@
         loading="lazy"
     >
     <figcaption>
-        Photo 3: The various lakes of the Swiftcurrent Valley. Bullhead, Redrock, 
-Fishercap, Swiftcurrent, and Sherburne Lakes, from bottom to top. Our campground was a 
-bit past Fishercap Lake, at Many Glacier.
+        Photo 3: The various lakes of the Swiftcurrent Valley. Bullhead, Redrock, Fishercap, Swiftcurrent, and Sherburne Lakes, from bottom to top. Our campground was a bit past Fishercap Lake, at Many Glacier.
     </figcaption>
 </figure>
 <p>I hustled up the trail, passing many parties on the way. The trail is in good condition, but switches back relentlessly through a forest and then up a barren mountainside. I topped out, checked out the fire lookout, and turned to head back down. I caught up with the family 1.5 miles down the trail, just as they were starting the steep descent down into the valley. From above, the trail looks like it is running straight off a cliff, but somehow the necessary weaknesses and notches in the cliffband are there like magic, and with minimal apparent dynamiting. An equivalent trail along the John Muir Trail would have been completely blasted into the mountainside, but this section of the CDT has a beautiful elegance to it.</p>
@@ -602,7 +631,7 @@ bit past Fishercap Lake, at Many Glacier.
 
                     -113.76669722222222,
 
-                    "The various lakes of the Swiftcurrent Valley. Bullhead, Redrock, \nFishercap, Swiftcurrent, and Sherburne Lakes, from bottom to top. Our campground was a \nbit past Fishercap Lake, at Many Glacier.",
+                    "The various lakes of the Swiftcurrent Valley. Bullhead, Redrock, Fishercap, Swiftcurrent, and Sherburne Lakes, from bottom to top. Our campground was a bit past Fishercap Lake, at Many Glacier.",
 
                     "photos/003.jpg"
 
