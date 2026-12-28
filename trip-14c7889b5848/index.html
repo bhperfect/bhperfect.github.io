@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -205,6 +209,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -306,7 +337,51 @@
 
     <article>
 
-        
+        <p>After finishing my PhD and preparing to move away from Washingotn, my girlfriend wanted to get in a last solid Cascades overnight. Gothic Basin is just the right combination of beautiful, not super crowded (at least it wasn&#x27;t in 2019), and a bit challenging. There are also excellent scambles up Gothic and Del Campo peaks from a base camp by Foggy Lake. I had bagged both peaks on an incredible trip a few years previously and the weather was perfectly amenable to swimming in the lake. This trip was colder and mostly overcast. Foggy Lake was also partially iced over, so no swimming for us. But we did enjoy a pleasant scramble up Del Campo.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Foggy lake can be an incredible swim, but its location and altitude tends to keep it frozen late into the season.
+    </figcaption>
+</figure>
+<p>The hike begins from a parking area at the southernmost section of the Mountain Loop Highway, where the South Fork Sauk river flows down from the Monte Cristo cirque and begins to parallel the road. The trail begins be traveling along the S Fork Sauk in a forested section, before turning uphill steeply. The trail is well-marked but a bit rough, and definitely enough to get you nice and sweaty with an overnight pack. Eventually you break out of the treeline and beautiful alpine scenery opens up. There are plentiful camping sites and a network of primitive trails surrounding the lake.</p>
+<p>We set up our tent and hammock and played cards, cooked dinner, and did some sunset photography.</p>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: Gothic Peak from across Foggy Lake.
+    </figcaption>
+</figure>
+<p>The next day, we awoke to chilly, overcast weather. The prudent option seemed to be to head up Del Campo Peak, the access trail to which was near our campsite. There is a primitive, but relatively easy to follow climbers&#x27; trail up to Del Campo. Snow sticks around until late season, and so traction and/or ice axes are advised for a few key traverses.</p>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: The snow traverse was straightforward, but a slip here would lead to a bad runout.
+    </figcaption>
+</figure>
+<p>The scramble is steep, with difficulties up to Class 4, but none of the moves are particularly exposed. It is engaging and enjoyable; it adds about 1300 feet of elevation from Foggy Lake, and most of that gain is at least 2nd class. We topped out, snapped some pictures, and waited in vain for the clouds to clear. We took the decent leisurely, had a lunch in camp, and then packed up and hiked out.</p>
+<figure id="photo-4">
+    <img
+        src="photos/004.jpg"
+        alt="Photo 4"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 4: Helmets are definitely recommended for this scramble. We had forgotten ours.
+    </figcaption>
+</figure>
 
     </article>
 
@@ -528,6 +603,22 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 

@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -205,6 +209,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge unavailable"
+          title="GPS not available"
+          aria-label="GPS: no">
+        <span aria-hidden="true">–</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -295,7 +326,29 @@
 
     <article>
 
-        
+        <p>I joined forces with my sister, who was trying to break into backcountry skiing, to tag a Tahoe classic: Mount Tallac. We began from Mount Tallac Road, which was blocked off for the winter shortly after the turnoff. We banged out some road miles and contoured Fallen Leaf Lake, keeping to the summer trail. Snow coverage was a bit thin, requiring some nimble skinning on my part (my sister, lacking climbing skins, was on snowshoes).</p>
+<p>There was a decent track heading up the broad bowl leading up to Tallac&#x27;s south ridge. Conditions were icy and firm, which allowed us to make good time. The last 1200 feet along the ridge to the summit, however, took much longer. We stayed much closer to the ridge than the summer trail and found varied conditions. We were just moving slowly. I spied a few of the couloirs on the eastern face, dropping precipitously from the ridge. We topped out and enjoyed the summit views, and then began a slow ski back down the ridge. I was very much still learning to ski, and my sister even more so. We skied short pitches in the varied snow, took some falls, and learned some lessons.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Working our way up the bowl.
+    </figcaption>
+</figure>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: Summit!
+    </figcaption>
+</figure>
+<p>Back at the wide bowl, the snow was still very firm and neither of us was confident enough to ski down it and risk an uncontrolled fall. We switched back to boots-- me in crampons and my sister with my MSR lightning ascent snowshoes for traction and had a humble descent back to the car.</p>
 
     </article>
 
@@ -503,6 +556,46 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+                addPhotoMarker(
+
+                    1,
+
+                    38.89416111111111,
+
+                    -120.09303888888888,
+
+                    "Working our way up the bowl.",
+
+                    "photos/001.jpg"
+
+                );
+
+            
+
+        
+
+            
+
+                addPhotoMarker(
+
+                    2,
+
+                    38.905975,
+
+                    -120.09896388888889,
+
+                    "Summit!",
+
+                    "photos/002.jpg"
+
+                );
+
+            
 
         
 

@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -203,6 +207,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge unavailable"
+          title="GPS not available"
+          aria-label="GPS: no">
+        <span aria-hidden="true">–</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -293,7 +324,30 @@
 
     <article>
 
-        
+        <p>Washington climbing partners Chad and Joe were working through California on a climbing road trip and I met up with them to go after the West Ridge of Mount Conness, known for being a relatively easy alpine ridge climb in a very cool setting. This was my first of what would be many trips to Conness in bids to climb the West Ridge.</p>
+<p>We got a somewhat late start after car camping just outside the eastern Yosemite gate. We followed the Carnegie Station Trail nearly until its end before turning uphill. The general gist of the route is to gain the large plateau to the SE of the Mt Conness summit, and then drop down on the West side to ascent the West Ridge to the summit. My other Conness trips (especially the 2023 trip) provide more detail about the approach.</p>
+<p>We reached the summit plateau as storm clouds built off to the West. We worked our way over to the &quot;death gulley&quot; that was the access to the West Ridge and stood at the top, contemplating. It looked doable, but not at all fun. We glanced back at the clouds and did some mental math on the timing. We fully expected that if we went for it, we would be getting wet. Instead, we followed the easy but exposed scramble route to tag the summit.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: An engaging scramble crosses a narrow ridge and ascends to the summit
+    </figcaption>
+</figure>
+<p>We began our descent just as raindrops started to fall. We quickly worked our way down, getting off of the last technical scrambling just as the skies opened up. We felt utterly vindicated that we were not currently on the climbing route, navigating wet rock. The rest of the way back to the cars was very wet, and we retreated down to Bridgeport for a hot meal. I was glad to tag the summit, but the West Ridge would take a few more attempts for me.</p>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: A thirsty marmot summons the storm that would chase us off the mountain.
+    </figcaption>
+</figure>
 
     </article>
 
@@ -501,6 +555,14 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
 
         
 

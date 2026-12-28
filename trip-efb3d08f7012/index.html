@@ -20,6 +20,10 @@
 
 
     <style>
+        .trip-status { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.status-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.45rem; border: 1px solid; border-radius: 4px; font-size: 0.75rem; line-height: 1.5; font-weight: normal; }
+.status-badge.available { color: #205c42; background: #edf6f0; border-color: #a9cbb8; }
+.status-badge.unavailable { color: #666; background: #f5f5f5; border-color: #d4d4d4; }
 
         body {
             margin: 0;
@@ -205,6 +209,33 @@
         </div>
 
 
+        <div class="trip-status" aria-label="Trip content and publication status">
+    
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
+    </span>
+    
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
+    </span>
+    
+    <span class="status-badge available"
+          title="Report photos available"
+          aria-label="Photos: yes">
+        <span aria-hidden="true">▧</span> Photos
+    </span>
+    
+    <span class="status-badge unavailable"
+          title="Not finalized"
+          aria-label="Finalized: no">
+        <span aria-hidden="true">–</span> Finalized
+    </span>
+    
+</div>
         <p class="construction-note">
             <em>This website is still under construction. Some trip reports may be incomplete. I am also aware of some anomalies in the GPS track statistics, particularly in the elevation gain.</em>
         </p>
@@ -306,7 +337,49 @@
 
     <article>
 
-        
+        <p>I took my girlfriend and my parents&#x27; dog, Wrigley, on a late fall backpacking trip in the Kit Carson wilderness. I had once skied at Dodge Ridge in my childhood and that general area seemed like a nice opportunity to explore California&#x27;s many trans-Sierra highways. We parked on a forest road that went up and behind the still-closed ski resort, where the road became impassable due to snow. We walked the road until the trailhead and then took the Bear Lake Trail up to Bear Lake.</p>
+<figure id="photo-1">
+    <img
+        src="photos/001.jpg"
+        alt="Photo 1"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 1: Road walking underway.
+    </figcaption>
+</figure>
+<figure id="photo-2">
+    <img
+        src="photos/002.jpg"
+        alt="Photo 2"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 2: We found a nicely sheltered spot with a dry patch to camp.
+    </figcaption>
+</figure>
+<p>We searched for a bit and located a dry, sheltered spot to camp. I took Wrigley scrambling up the rocks just uphill from our camp, and he took to it like a champ!</p>
+<figure id="photo-3">
+    <img
+        src="photos/003.jpg"
+        alt="Photo 3"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 3: Wrigley appreciated the extra blanket.
+    </figcaption>
+</figure>
+<figure id="photo-4">
+    <img
+        src="photos/004.jpg"
+        alt="Photo 4"
+        loading="lazy"
+    >
+    <figcaption>
+        Photo 4: A little golden hour scrambling.
+    </figcaption>
+</figure>
+<p>We cooked a tasty meal of backcountry curry, spent the long night in the tent, and reversed our tracks the next day. This was a great little spot, with few people (likely due to the time of year), little red tape, and not too far from the trailhead. Highly recommended for an easy, low stakes out and back option.</p>
 
     </article>
 
@@ -528,6 +601,22 @@
          * Only GPS-tagged photographs
          * receive markers.
          */
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
+
+        
+
+            
 
         
 
