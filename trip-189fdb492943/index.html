@@ -198,10 +198,8 @@
 
         <div class="trip-meta">
 
-            2023-09-26
+            2023-09-16
 
-            
-                – 2023-09-27
             
 
             · Climbing
@@ -211,10 +209,10 @@
 
         <div class="trip-status" aria-label="Trip content and publication status">
     
-    <span class="status-badge unavailable"
-          title="GPS not available"
-          aria-label="GPS: no">
-        <span aria-hidden="true">–</span> GPS
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
     </span>
     
     <span class="status-badge available"
@@ -257,7 +255,7 @@
             </div>
 
             <div class="stat-value">
-                0.0
+                10.8
                 mi
             </div>
 
@@ -271,7 +269,7 @@
             </div>
 
             <div class="stat-value">
-                0
+                4093
                 ft
             </div>
 
@@ -302,7 +300,8 @@
 
                 
 
-                    —
+                    12523
+                    ft
 
                 
 
@@ -319,6 +318,16 @@
 
     <h2>Route</h2>
 
+    
+    <ul class="gpx-downloads">
+        
+        <li>
+            <a href="gps/2023_09_16_West_Ridge_Conness.gpx" download="2023_09_16_West_Ridge_Conness.gpx">
+                Download GPX
+            </a>
+        </li>
+        
+    </ul>
     
 
     <div id="map"></div>
@@ -402,8 +411,8 @@
 
     const map = L.map("map").setView(
         [
-            37.96704,
-            -119.3213
+            37.96543,
+            -119.314845
         ],
         11
     );
@@ -574,6 +583,20 @@
 
         const promises = [];
 
+
+        
+
+            promises.push(
+
+                addTrack(
+
+                    "map/2023_09_16_West_Ridge_Conness.geojson",
+
+                    "2023_09_16_West_Ridge_Conness"
+
+                )
+
+            );
 
         
 

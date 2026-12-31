@@ -211,10 +211,10 @@
 
         <div class="trip-status" aria-label="Trip content and publication status">
     
-    <span class="status-badge unavailable"
-          title="GPS not available"
-          aria-label="GPS: no">
-        <span aria-hidden="true">–</span> GPS
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
     </span>
     
     <span class="status-badge available"
@@ -257,7 +257,7 @@
             </div>
 
             <div class="stat-value">
-                0.0
+                11.4
                 mi
             </div>
 
@@ -271,7 +271,7 @@
             </div>
 
             <div class="stat-value">
-                0
+                7248
                 ft
             </div>
 
@@ -302,7 +302,8 @@
 
                 
 
-                    —
+                    14125
+                    ft
 
                 
 
@@ -319,6 +320,16 @@
 
     <h2>Route</h2>
 
+    
+    <ul class="gpx-downloads">
+        
+        <li>
+            <a href="gps/2023_05_19_Casaval_Ridge.gpx" download="2023_05_19_Casaval_Ridge.gpx">
+                Download GPX
+            </a>
+        </li>
+        
+    </ul>
     
 
     <div id="map"></div>
@@ -387,8 +398,8 @@
 
     const map = L.map("map").setView(
         [
-            41.40921,
-            -122.1949
+            41.389899,
+            -122.213788
         ],
         11
     );
@@ -559,6 +570,20 @@
 
         const promises = [];
 
+
+        
+
+            promises.push(
+
+                addTrack(
+
+                    "map/2023_05_19_Casaval_Ridge.geojson",
+
+                    "2023_05_19_Casaval_Ridge"
+
+                )
+
+            );
 
         
 

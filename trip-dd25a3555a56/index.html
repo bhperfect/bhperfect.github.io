@@ -198,7 +198,7 @@
 
         <div class="trip-meta">
 
-            2019-04-24
+            2019-04-14
 
             
 
@@ -209,16 +209,16 @@
 
         <div class="trip-status" aria-label="Trip content and publication status">
     
-    <span class="status-badge unavailable"
-          title="GPS not available"
-          aria-label="GPS: no">
-        <span aria-hidden="true">–</span> GPS
+    <span class="status-badge available"
+          title="GPS track available"
+          aria-label="GPS: yes">
+        <span aria-hidden="true">⌖</span> GPS
     </span>
     
-    <span class="status-badge unavailable"
-          title="Report not available"
-          aria-label="Report: no">
-        <span aria-hidden="true">–</span> Report
+    <span class="status-badge available"
+          title="Written report available"
+          aria-label="Report: yes">
+        <span aria-hidden="true">≡</span> Report
     </span>
     
     <span class="status-badge unavailable"
@@ -255,7 +255,7 @@
             </div>
 
             <div class="stat-value">
-                0.0
+                3.1
                 mi
             </div>
 
@@ -269,7 +269,7 @@
             </div>
 
             <div class="stat-value">
-                0
+                1509
                 ft
             </div>
 
@@ -300,7 +300,8 @@
 
                 
 
-                    —
+                    3708
+                    ft
 
                 
 
@@ -318,13 +319,24 @@
     <h2>Route</h2>
 
     
+    <ul class="gpx-downloads">
+        
+        <li>
+            <a href="gps/Mount_Hyak.gpx" download="Mount_Hyak.gpx">
+                Download GPX
+            </a>
+        </li>
+        
+    </ul>
+    
 
     <div id="map"></div>
 
 
     <article>
 
-        
+        <p>Once upon a time, on Wednesdays evenings in the spring, a healthy-sized group of people would gather at Snoqualmie Pass after the resort closed. There was an unofficial skimo course, and a fun group of people would get get after it, and then go have a beer at the local watering hole.</p>
+<p>The practice was eventually banned by Snoqualmie Pass, and I had moved away from Seattle besides, but the memory lives on. I did not make it to many of these, but in large part, this was how I learned how to ski. I would charge up the hill with the best of them, rip my skins, and then flounder my way downhill. I finished dead fucking last every time, but it didn&#x27;t matter. It was free, I could go there after a day in the lab, and the community was excellent. I miss it.</p>
 
     </article>
 
@@ -519,6 +531,20 @@
 
         const promises = [];
 
+
+        
+
+            promises.push(
+
+                addTrack(
+
+                    "map/Mount_Hyak.geojson",
+
+                    "Mount_Hyak"
+
+                )
+
+            );
 
         
 
