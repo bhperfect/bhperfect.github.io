@@ -5,10 +5,11 @@
       <text>Garmin International</text>
     </link>
     <time>2018-05-25T05:21:46Z</time>
-    <bounds minlat="48.695988385006785" maxlat="48.77602256834507" minlon="-121.84269349090755" maxlon="-121.79359800182283" />
+    <bounds minlat="48.695988385006785" maxlat="48.776797000" minlon="-121.84269349090755" maxlon="-121.79359800182283" />
   </metadata>
   <trk>
     <name>Current Track: 14 APR 2018 22:35</name>
+    <desc>Recorded track with an untimed estimated summit extension after the final ascent fix. Descent recording gap is not reconstructed.</desc>
     <extensions>
       <gpxtrx:TrackExtension>
         <gpxtrx:DisplayColor>Red</gpxtrx:DisplayColor>
@@ -7003,6 +7004,86 @@
         <ele>3259.01</ele>
         <time>2018-05-21T18:18:24Z</time>
       </trkpt>
+    </trkseg>
+    <trkseg>
+      <!-- Estimated summit extension; no recording, timestamps intentionally omitted. -->
+      <trkpt lat="48.775948640" lon="-121.817260953">
+        <ele>3259.01</ele>
+        <desc>Estimated summit extension begins at last recorded ascent fix; no timestamp.</desc>
+      </trkpt>
+      <trkpt lat="48.775985525" lon="-121.817139476">
+        <ele>3259.21</ele>
+      </trkpt>
+      <trkpt lat="48.776022410" lon="-121.817018000">
+        <ele>3259.57</ele>
+      </trkpt>
+      <trkpt lat="48.776059296" lon="-121.816896524">
+        <ele>3260.04</ele>
+      </trkpt>
+      <trkpt lat="48.776096181" lon="-121.816775048">
+        <ele>3260.37</ele>
+      </trkpt>
+      <trkpt lat="48.776133066" lon="-121.816653572">
+        <ele>3260.68</ele>
+      </trkpt>
+      <trkpt lat="48.776169951" lon="-121.816532095">
+        <ele>3260.94</ele>
+      </trkpt>
+      <trkpt lat="48.776206836" lon="-121.816410619">
+        <ele>3261.05</ele>
+      </trkpt>
+      <trkpt lat="48.776243722" lon="-121.816289143">
+        <ele>3261.23</ele>
+      </trkpt>
+      <trkpt lat="48.776280607" lon="-121.816167667">
+        <ele>3261.26</ele>
+      </trkpt>
+      <trkpt lat="48.776317492" lon="-121.816046191">
+        <ele>3261.45</ele>
+      </trkpt>
+      <trkpt lat="48.776354377" lon="-121.815924714">
+        <ele>3261.83</ele>
+      </trkpt>
+      <trkpt lat="48.776391263" lon="-121.815803238">
+        <ele>3262.39</ele>
+      </trkpt>
+      <trkpt lat="48.776428148" lon="-121.815681762">
+        <ele>3263.22</ele>
+      </trkpt>
+      <trkpt lat="48.776465033" lon="-121.815560286">
+        <ele>3264.23</ele>
+      </trkpt>
+      <trkpt lat="48.776501918" lon="-121.815438810">
+        <ele>3265.43</ele>
+      </trkpt>
+      <trkpt lat="48.776538803" lon="-121.815317333">
+        <ele>3266.93</ele>
+      </trkpt>
+      <trkpt lat="48.776575689" lon="-121.815195857">
+        <ele>3269.45</ele>
+      </trkpt>
+      <trkpt lat="48.776612574" lon="-121.815074381">
+        <ele>3271.39</ele>
+      </trkpt>
+      <trkpt lat="48.776649459" lon="-121.814952905">
+        <ele>3274.81</ele>
+      </trkpt>
+      <trkpt lat="48.776686344" lon="-121.814831429">
+        <ele>3278.43</ele>
+      </trkpt>
+      <trkpt lat="48.776723230" lon="-121.814709952">
+        <ele>3282.20</ele>
+      </trkpt>
+      <trkpt lat="48.776760115" lon="-121.814588476">
+        <ele>3285.32</ele>
+      </trkpt>
+      <trkpt lat="48.776797000" lon="-121.814467000">
+        <ele>3285.40</ele>
+        <name>Grant Peak (estimated summit visit)</name>
+        <desc>Published summit position and elevation, not a recorded GPS fix.</desc>
+      </trkpt>
+    </trkseg>
+    <trkseg>
       <trkpt lat="48.76354090869427" lon="-121.82766817510128">
         <ele>2617.81</ele>
         <time>2018-05-21T21:32:56Z</time>
